@@ -4,6 +4,15 @@ Our client "MHC" is a digital healthcare ecosystem that partners with hospitals,
 As part of our collaboration with MHC, our team worked on a project for S Hospitals to integrate their HIS (Hospital Information System) with the MHC servers. This involved a smooth data integration process to ensure the HIS and MHC systems worked together seamlessly. 
  
 By working closely with MHC, we were able to deliver a successful integration model that resulted in improved operational efficiencies and enhanced patient care. 
+## Objectives
+
+## Key Features
+
+## How to Use This Wiki
+
+
+## Getting Help
+Data InterOps Contact details
 
 # Getting started
 ## Installation and Configuration of Mirth Connect
@@ -15,7 +24,7 @@ Internet access (for downloading Mirth Connect)
 **Download Mirth Connect:**
 
 Go to the Mirth Connect website (https://www.nextgen.com/products-and-services/NextGen-Connect-Integration-Engine), navigate to the downloads section, and download the latest stable version of Mirth Connect for your operating system.
-### Install Java (JRE or JDK):
+**Install Java (JRE or JDK):**
 
 If you don't have Java installed on your system, download and install the appropriate version of Java required by Mirth Connect. You can check the minimum required Java version in the Mirth Connect documentation.
 **Install Mirth Connect:**
@@ -41,7 +50,7 @@ In the Administrator Console, navigate to "Settings" > "Database" to configure t
 ### Certificate Configuration (Optional):
 
 If your project requires secure communication, you may need to set up SSL certificates. Navigate to "Settings" > "Certificate Manager" to upload and configure SSL certificates.
-### Create a New Channel:
+**Create a New Channel:**
 
 In the Administrator Console, navigate to "Channels" > "Create New Channel" to begin creating a new channel. Follow the steps in the Channel Setup Wizard to configure the channel based on your project's requirements.
 **Start the Channel:**
